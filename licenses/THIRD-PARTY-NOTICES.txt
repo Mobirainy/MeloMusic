@@ -1,0 +1,58 @@
+# Third-party dependencies and notices
+
+Melo Music is licensed under AGPL-3.0; this file lists direct third-party
+components used by the public 1.0.0 build. Copyright and license of each
+component remain with its authors. Transitive dependencies resolved by Gradle
+retain their own licenses in the published metadata/artifacts.
+
+## Runtime and libraries
+
+| Component | Version | License |
+| --- | --- | --- |
+| Compose Miuix Navigation (`top.yukonga.miuix.kmp:miuix-nav-android`) | 0.9.5-rc06 | Apache-2.0 |
+| ZXing Core (`com.google.zxing:core`) | 3.5.4 | Apache-2.0 |
+| AndroidX NavigationEvent (`androidx.navigationevent:navigationevent`) | 1.2.0 | Apache-2.0 |
+| AndroidX DataStore Preferences | 1.2.1 | Apache-2.0 |
+| AndroidX Media3 ExoPlayer / Session | 1.11.1 | Apache-2.0 |
+| AndroidX Core KTX | 1.19.1 | Apache-2.0 |
+| AndroidX Activity Compose | 1.13.0 | Apache-2.0 |
+| AndroidX Lifecycle Runtime Compose | 2.10.0 | Apache-2.0 |
+| AndroidX Compose UI / Foundation / Runtime / Animation | 1.13.0 | Apache-2.0 |
+| AndroidX Compose Material 3 | 1.5.0 | Apache-2.0 |
+| AndroidX Material Icons (selected source vectors) | 1.7.8 | Apache-2.0 |
+| AndroidX Navigation3 UI (kit) | 1.2.1 | Apache-2.0 |
+| AndroidX DynamicAnimation (kit) | 1.1.0 | Apache-2.0 |
+
+AndroidX / Jetpack projects: https://developer.android.com/jetpack/androidx
+and https://github.com/androidx/media. Material Icons are Copyright The Android
+Open Source Project. Miuix Navigation is Copyright compose-miuix-ui
+contributors; see https://github.com/compose-miuix-ui/miuix.
+
+## Build tools and test dependencies
+
+- Kotlin / Kotlin Gradle Plugin / Compose compiler plugin 2.5.0 — Apache-2.0
+- Android Gradle Plugin 9.5.3 — Apache-2.0
+- Gradle 9.9.3 wrapper — Apache-2.0
+- JUnit 4.13.2 (tests only) — Eclipse Public License 1.0
+- Kotlin standard library and kotlinx.coroutines — Apache-2.0
+- Other Gradle-resolved transitives — their respective licenses
+
+## Project code, UI kit and assets
+
+- COUI-Kit interface library and selected animation/shadow code: see
+  `NOTICE.txt`, `kit/LICENSE` and `MPL-2.0.txt`. Files carrying Google/Skia
+  notices are BSD-licensed; AndroidX search path is Apache-2.0.
+- About page animation media: adapted from COUI-Kit Demo open media under
+  MPL-2.0 with color changes, via the AGPL upstream snapshot; see `About.txt`.
+- Text of Apache-2.0: `Apache-2.0.txt`. Text of MPL-2.0: `MPL-2.0.txt`.
+  Text of AGPL-3.0: repository root `LICENSE`. Skia BSD: `Skia.txt` and
+  `kit/src/main/resources/META-INF/coui-skia-LICENSE`.
+- Complete direct-dependency versions are declared in `gradle/libs.versions.toml`
+  and the `app` / `kit` Gradle build files. Where a declared version is newer
+  than a bundled icon source, the source snapshot is noted beside that asset.
+
+## Icon and media provenance
+
+See `ICON_SOURCES.txt`, `kit/ICON_SOURCES.md`, `About.txt` and
+`kit/RESOURCE_SOURCES.md`. Public 1.0.0 contains no icon extracted from a
+phone vendor's system applications; `coui-icons` was removed entirely.

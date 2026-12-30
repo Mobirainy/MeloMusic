@@ -1,0 +1,51 @@
+# Upstream notice and modification record
+
+Melo Music includes code adapted from the following AGPL-3.0 projects. This
+notice preserves upstream attribution and is not a product name, endorsement,
+or claim of official affiliation.
+
+## Original project: Megurine（寻音）
+
+- Original project: https://github.com/misaka10902/Megurine
+- Original author: misaka10902
+- License: GNU Affero General Public License v3.0 (AGPL-3.0)
+
+## Modified upstream application
+
+RainMusic is a modified version of Megurine. Original changes by Mobirainy
+(2026) included removing local library/WebDAV/local favorites, adding NetEase
+Cloud Music account login, recommendations, charts, liked songs and online
+playback, migrating the UI to COUI-Kit, and rewriting the about page and
+first-run onboarding. The upstream source snapshot is archived at:
+https://github.com/Mobirainy/RainMusic/tree/c221f5244b9edb705f2dc985b019fe76daaf4ffc
+
+## Melo Music modifications
+
+Melo Music is a further modified and independently branded version distributed
+under the same AGPL-3.0 license (see the repository root LICENSE):
+
+- Renamed the project to Melo Music and the package to `com.melo.music`;
+  reset the first public release to version 1.0.0 / versionCode 1.
+- Removed the local library, local playback, import and offline recommendation
+  fallback paths. Account content and search are read on demand from the
+  online service; no whole-library sync is performed at login.
+- Reworked navigation and predictive back: system navigation events drive
+  Miuix route previews; in-page player, lyrics, search and filter steps use an
+  ordinary back action after release. The old manual edge-touch gesture layer
+  and its settings switch were removed. Playback continues to use the normal
+  shared-artwork player collapse transition after release.
+- Updated the visual identity, about page, icons, playback/lyrics behavior,
+  themes, account-state reconciliation, settings and packaging for this release.
+- Replaced vendor-derived icons. App icons now come from Apache-2.0 AndroidX
+  Material Icons via `MeloIcons.kt` or from AGPL-compatible self-drawn glyphs;
+  the `coui-icons` module was removed. Three simple kit glyphs were redrawn
+  independently. The search vector retains its AndroidX attribution.
+- Removed obsolete pre-publication audits from the repository and rewrote the
+  public documentation for 1.0.0.
+
+The original copyright and license notices remain in effect. The complete
+corresponding source for the released APK is this repository. Third-party
+component notices and license texts are listed in THIRD-PARTY-NOTICES.txt and
+the other files under `licenses/`; these are also packaged into the app from
+the `licenses` asset directory. The historic source includes additional
+provenance in file headers.

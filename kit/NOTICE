@@ -1,0 +1,47 @@
+COUI-Kit 许可与来源说明（kit 模块）
+================================
+
+除另有声明的第三方内容外，本模块自有源代码适用 Mozilla Public License,
+version 2.0（SPDX: MPL-2.0）。完整许可见 kit/LICENSE 与根目录
+licenses/MPL-2.0.txt。
+
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this
+file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+第三方代码、工具和资源不因本声明而改用 MPL-2.0；其已有许可、版权及
+来源声明继续适用。本声明不授予本项目无权授予的第三方权利。
+
+Skia BSD 文件
+-------------
+
+以下文件保留 Google 版权与 Skia BSD 许可声明（见文件头）：
+  src/main/java/com/itos/coui/effect/CouiShadowFastGeometry.kt
+  src/main/java/com/itos/coui/effect/CouiShadowTessellator.kt
+许可原文位于 src/main/resources/META-INF/coui-skia-LICENSE，另见根目录
+licenses/Skia.txt。
+
+AndroidX 搜索图标
+-----------------
+
+src/main/res/drawable/coui_search.xml 保留 AndroidX Material Icons
+Outlined.Search 的路径，转换为 Android vector drawable，不再依赖图标库。
+Copyright 2025 The Android Open Source Project.
+许可：Apache License 2.0，全文位于
+  src/main/resources/META-INF/coui-androidx-LICENSE。
+
+项目自绘图标
+------------
+
+src/main/res/drawable/coui_pop_up_next.xml、
+coui_menu_selection_checkmark.xml 与 coui_switch_loading.xml 是 Melo Music
+独立绘制的简单几何图形，替代了历史版本中来源不清的厂商资源；它们
+不来自电话厂商系统材料。来源清单见 ICON_SOURCES.md 与根目录
+licenses/ICON_SOURCES.txt。kit 内不再包含任何 PNG 图标。
+
+名称与标识
+----------
+
+上游名称与标识使用政策见 TRADEMARKS.md；该政策独立于代码许可，不增加
+或改变 MPL-2.0 授予的代码权利。Melo Music 仅保留上游许可所需署名，
+不使用上游名称或标识作为自身产品品牌。

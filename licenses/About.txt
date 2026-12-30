@@ -1,0 +1,44 @@
+Melo Music 上游来源与修改记录
+===========================
+
+本文件保留开源上游的署名、授权和修改轨迹。项目对外名称与界面品牌为
+Melo Music；以下历史项目名称仅用于如实标注来源。
+
+一、应用代码与视觉参考
+-----------------------
+
+1. Melo Music 应用代码整体按 GNU AGPL 3.0 提供，见根目录 LICENSE。
+   AGPL 上游来源及修改史见 UPSTREAM-NOTICE.txt。
+
+2. 应用的部分播放控制、播放页／迷你栏布局与过渡、歌词交互和界面图标
+   自 AGPL-3.0 上游的对应实现改编，并入 Melo Music 的状态管理、主题与
+   播放管线。各文件保留其原版权／许可说明；相关源码随仓库提供。
+   详见 UPSTREAM-NOTICE.txt、THIRD-PARTY-NOTICES.txt。
+
+3. 1.0.0 发布清理：整个旧图标模块 coui-icons 及其中的手机系统图标
+   提取物已删除；应用内图标改用 Apache-2.0 的 AndroidX Material Icons
+   及 AGPL 上游中可依 AGPL 使用的自绘图标。kit 中三个可替换的几何图标
+   已由本项目独立重绘；COUI-Kit 的搜索矢量保留 Apache-2.0 版权头。
+
+二、关于页媒体
+---------------
+
+about_hero.mp4、about_hero_first_frame.png 和 about_hero_last_frame.png
+来自 COUI-Kit Demo 的开源示例素材，由 Mobirainy 在 AGPL 上游项目中
+按 MPL-2.0 改编及换色，并随该上游仓库提交分布；Melo Music 使用相同
+媒体素材并独立绘制名称、版本与应用界面。
+
+上游素材：
+https://github.com/ItosEO/COUI-Kit
+上游项目声明（供追溯原名及来源）：
+https://github.com/Mobirainy/RainMusic
+本仓库相关许可：MPL-2.0.txt、NOTICE.txt。
+
+三、组件与依赖
+---------------
+
+COUI-Kit 界面组件以 MPL-2.0 提供；Melo Music 的 kit 为其精简、适配和
+修改版，对应源码在 kit 模块。Compose Miuix Navigation 0.9.5-rc06，
+Copyright 2026 compose-miuix-ui contributors，Apache License 2.0。
+AndroidX、Media3、ZXing 等依赖的完整直接依赖清单及许可见
+THIRD-PARTY-NOTICES.txt。

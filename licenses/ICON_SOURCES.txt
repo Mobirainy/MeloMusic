@@ -1,0 +1,22 @@
+# Melo Music 1.0.0 图标来源清单
+
+本版已在公开前完成图标清理；仓库不再包含从手机厂商系统应用提取或派生的图标。
+
+## 应用模块
+
+- `app/src/main/java/com/melo/music/MeloIcons.kt`：应用图标统一入口，全部映射为 AndroidX Material Icons 的 Apache-2.0 矢量（`androidx.compose.material.icons`，源版本 1.7.8）。包含返回、前进、关闭、添加、音量、曲库、调节、收藏、设置、音频文件、用户、专辑、分享、信息、删除、更多等必要图标。
+- `app/src/main/java/com/melo/music/CouiAppIcons.kt` 与 `app/src/main/res/drawable/coui_*.xml` 中的播放控制等自绘矢量：来自按 GNU AGPL 3.0 提供的上游实现或为适配 Melo Music 而修改，不属于厂商系统图标。版权与修改链见 `UPSTREAM-NOTICE.txt` 和源文件头部。
+- AndroidX 图标文件的版权声明保留在 `app/src/main/java/androidx/compose/material/icons/` 内；许可全文见 `Apache-2.0.txt`。
+- 历史上曾存在的 `coui-icons` 模块已从仓库整体移除，其 `typedarray`、厂商系统矢量、PNG 等均不在公开发布源码或 APK 中。
+
+## kit 模块
+
+- `kit/src/main/res/drawable/coui_search.xml`：AndroidX Material Icons Outlined.Search 的正式 Apache-2.0 路径，保留版权头；见 `kit/src/main/resources/META-INF/coui-androidx-LICENSE`。
+- `kit/src/main/res/drawable/coui_pop_up_next.xml`：Melo Music 独立绘制的菜单箭头（简单折线、圆角描边）。
+- `kit/src/main/res/drawable/coui_menu_selection_checkmark.xml`：Melo Music 独立绘制的选择勾（简单折线、圆角描边）。
+- `kit/src/main/res/drawable/coui_switch_loading.xml`：Melo Music 独立绘制的加载圆弧。
+- kit 中不再包含任何 PNG 或厂商提取的矢量。其余按 COUI-Kit 提供的界面代码不带厂商图标资源。
+
+## 音频控制与界面图形
+
+播放/暂停、上一首、下一首、循环模式、爱心、列表、词/译、音量等应用内图标均为项目按 AGPL 上游或自身代码提供的矢量资源；无 Apple、Google、网易云官方应用图标、手机厂商 Logo 或第三方商标图形。名称与许可见 `NOTICE.txt`。
