@@ -24,14 +24,6 @@ Melo Music 是一款围绕网易云音乐账号设计的 Android 原生音乐播
 
 完整的产品说明、使用步骤、权限和限制见 [软件说明](SOFTWARE_DESCRIPTION.md)。
 
-## 返回手势（1.0.0）
-
-1.0.0 从设置中移除了「预测式返回动画」开关。在系统支持预测性返回的设备上，二级页面默认使用系统预测返回预览，只有开启「减少动态效果」才退回普通返回：
-
-- 页面路由使用系统 `NavigationEventDispatcher` → Miuix `NavDisplay`，转场随系统返回进度移动，可回拉取消、松手提交或回弹。应用不拦截窗口原始触摸，不自行计算页面位移。
-- 播放器、歌词、主页面搜索和筛选属于页面内步骤：按住期间画面保持不动，松手后才执行普通的页内返回或播放器收起弹簧。播放器收起沿用共享封面／迷你栏过渡，不随返回手势缩放。
-- 旧版本可能留下的 `edgeBack=false` 设置值不再影响行为；此项不再显示或读取为开关。系统不提供预测预览时普通返回仍然可用；不同厂商的具体表现由系统实现决定。
-
 ## 数据与兼容性
 
 应用直接通过 HTTPS 请求网易云音乐服务，不包含内置歌曲、账号或应用内广告／统计推送 SDK，也没有自建中转服务器。登录后只读取账号资料，打开或刷新具体页面时才请求对应内容，不会全量扫描账号歌单。封面缓存、搜索历史和队列保存在应用私有目录；清单设置 `allowBackup=false`、`usesCleartextTraffic=false`，只申请联网、网络状态、媒体播放前台服务和唤醒锁权限。
@@ -42,7 +34,7 @@ Melo Music 是一款围绕网易云音乐账号设计的 Android 原生音乐播
 
 - `app`：Kotlin、Jetpack Compose 页面与动效。`CloudLibrary`／`NeteaseClient` 处理账号和按需读取，`Playback` 管理统一播放状态，`PlayerLayer`／`PlayerSheet`／`Lyrics` 负责播放页与歌词，`Settings` 保存设置，`MeloIcons` 集中管理应用图标。
 - `kit`：基于 [COUI-Kit](https://github.com/ItosEO/COUI-Kit) 的精简界面组件与兼容控件，自有代码按 MPL-2.0 提供。
-- `app/src/test`：JVM 单元测试；`app/src/androidTest`：Android 设备测试，覆盖账号、按需读取、播放、歌词、预测返回和打包规则。
+- `app/src/test`：JVM 单元测试；`app/src/androidTest`：Android 设备测试，覆盖账号、按需读取、播放、歌词和打包规则。
 - [licenses](licenses/)：GNU AGPL 3.0、MPL-2.0、Apache-2.0、Skia BSD 等许可文本，以及第三方依赖和素材来源声明。`licenses/` 也作为应用内置的许可页面来源一起打包。
 
 ## 构建
